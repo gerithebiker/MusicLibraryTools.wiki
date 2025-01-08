@@ -6,6 +6,6 @@
 
 ## Direct install
 
-<a href="https://raw.githubusercontent.com/yourusername/MusicTools/main/Install-MusicTools.ps1" download>
+<a href="https://raw.githubusercontent.com/gerithebiker/MusicTools/main/Install-MusicTools.ps1" download>
   <button>Download and Run Installer</button>
 </a>
