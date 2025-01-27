@@ -1,6 +1,7 @@
 # Welcome to the MusicTools wiki!
 
 The goal of this minimalist music library handling tool set is to be able to easily manage your music collection. I like to use a Commander-like tool to manage files, not Explorer or Finder, those guyz are very uncomfortable for me. These script were designed to use primarily with a commander, though you can use them individually in command line. Not too recommended though, as the parameter handling can be a bit overwhelming... The music library should strictly follow this file structure:
+
 LibraryRoot ┐
             ├ MyBand ┐
             │        ├ 1999 - MyBand's First Album (2001 Blue Note 16-44)
